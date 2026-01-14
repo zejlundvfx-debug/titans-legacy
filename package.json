@@ -1,0 +1,42 @@
+{
+  "name": "titans-legacy",
+  "version": "1.0.0",
+  "description": "Titans Legacy - 2D Top-Down RPG",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "pixi.js": "^8.0.0",
+    "electron-updater": "^6.1.7"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zejlundvfx-debug/titans-legacy.git"
+  },
+  "devDependencies": {
+    "electron": "^39.2.7",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.titans.legacy",
+    "productName": "Titans Legacy",
+    "win": {
+      "target": [
+        "nsis"
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "artifactName": "${productName} Setup ${version}.${ext}",
+      "publish": [
+        "github"
+      ]
+    }
+  }
+}
